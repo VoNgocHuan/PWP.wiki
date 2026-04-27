@@ -98,8 +98,19 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+<img width="551" height="712" alt="image" src="https://github.com/user-attachments/assets/af882ead-ea46-45d3-8d1b-4a8282ed8da9" />
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+
+|Use Case | Actor | API Resource | Method | Description |
+|--- | --- | --- | --- | --- |
+| Browse Events | Guest, Authenticated | /api/events/ | GET | Retrieve all events with ticket details |
+| Search Events | Guest, Authenticated | /api/events/ | GET | Filter events client-side by title, venue, or city |
+| Login | Guest | /api/auth/login/ | POST | Authenticate user with email/password, receive JWT token |
+| Purchase Ticket | Authenticated | /api/orders/ | POST | Create order to buy a ticket |
+| View My Tickets | Authenticated | /api/users/{id}/orders/ | GET | Retrieve all orders belonging to the logged-in user |
+| Cancel Order | Authenticated | /api/orders/{id}/ | DELETE | Cancel/delete an unused order |
+| Logout | Authenticated | /api/auth/logout/ | POST | Revoke JWT token and end session |
+
 
 ---
 
