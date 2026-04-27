@@ -74,6 +74,7 @@ it is a simple, user-friendly web interface to discover and buy tickets without 
 RESTful API Functionality Consumed:
 
 | API Endpoint | Method | Function in Client |
+| --- | --- | --- |
 | /api/auth/login/ | POST | User login with email/password |
 | /api/auth/logout/ | POST | User logout (revoke token) |
 | /api/events/ | GET | Load and display all events with tickets |
