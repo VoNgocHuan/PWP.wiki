@@ -146,6 +146,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 <bloquote>
 Draw the screen workflow of your client (show the possible screens that you can access from one specific screen, that is a hierarchy of screens)
+<img width="1184" height="840" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/fd8397a6-f19e-48bb-b91c-f3ee280b18f1" />
 
 </bloquote>
 
