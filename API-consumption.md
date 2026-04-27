@@ -289,15 +289,15 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+We have used deepseek for error dectection and handling.
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|bug test|MD. Nur-E Ferdaus| 17 hours | 
+|Auxiliary|Niklas Raesalmi| 18 hours | 
+|Client|Huan Vo| 20 hours | 
+|client|Niranjan Sreegith| 18 hours| 
 |||| 
