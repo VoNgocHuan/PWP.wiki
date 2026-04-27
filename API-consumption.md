@@ -155,6 +155,8 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 :pencil2: *Add your diagrams here*
 
+<img width="600" height="400" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/38a4f91d-cba3-41e9-8a7b-ae41e5ecfb16" />
+
 ## Client implementation
 
 <details>
