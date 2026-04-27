@@ -346,6 +346,20 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 :pencil2: *Write your text here*
 
+The Ticketing API uses Redis for server-side caching to improve performance for frequently accessed resources.
+
+| GET endpoint | Cached? | Cache time | Reason |
+|---|---|---|---|
+| `/api/users/` | Yes | 5 minutes | The full user list does not change often. |
+| `/api/users/{id}/` | Yes | 5 minutes | Individual user details are usually stable. |
+| `/api/events/` | Yes | 5 minutes | Event lists are commonly requested and do not change constantly. |
+| `/api/events/{id}/` | Yes | 2 minutes | Event details may change, so the cache time is shorter. |
+| `/api/events/{id}/tickets/` | Yes | 2 minutes | Ticket availability can change when tickets are bought. |
+| `/api/orders/` | No | N/A | Orders are private user-specific data and should always be fresh. |
+| `/api/users/{id}/orders/` | No | N/A | User order history is private and can change often. |
+
+Manual cache clearing happens when related data is changed. For example, user cache is cleared when a user is created, updated, or deleted. Event and ticket caches are cleared when events or tickets are changed. Order creation or cancellation can also clear ticket-related cache because ticket availability may change.
+
 ---
 
 ### Authentication
@@ -363,9 +377,36 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil2: *Write your text here*
 
+The API uses **JWT authentication**. A user logs in with email and password, and the API returns a token. For protected endpoints, the client sends the token in the request header:
+
+```http
+Authorization: Bearer <token>
+```
+
+| Resource | Authentication requirement | Reason |
+|---|---|---|
+| Login | Not required | Users need to log in before having a token. |
+| Register user | Not required | New users must be able to create an account. |
+| Users | Required | User information should not be public. |
+| Events `GET` | Not required | Events are public and can be browsed by anyone. |
+| Events create/update/delete | Required | Only authenticated users should modify events. |
+| Tickets `GET` | Not required | Ticket information for events is public. |
+| Tickets create/update/delete | Required | Only authenticated users should manage tickets. |
+| Orders | Required | Orders are private and linked to a specific user. |
+| Logout | Required | Only logged-in users can log out. |
+
+API keys are not currently distributed manually. If API keys are added later, they would be generated for registered users or trusted clients, shown only once when created, and sent in requests using a header such as:
+
+```http
+X-API-Key: <api-key>
+```
 ---
 
 # Use of AI
+
+---
+
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 ### VSCode Github Copilot
 - Used for autofiling functions and line-by-line code suggestions. There aren't any logs to show for this as there were no prompts made. 
@@ -375,10 +416,6 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 Prompt:
 "I have a Flask ticketing app and I need a pytest test suite for it. I have provided you as an attachment the ticketing logic files. It uses SQLAlchemy and I want SQLite test database. Can you make separate test files for API tests, model tests, utility tests, and views? The app has users, events, tickets and orders, so include tests for creating and fetching those and a few model tests to check that objects can be created properly. For the API tests use class based pytest structure."
-
----
-
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 ---
 
