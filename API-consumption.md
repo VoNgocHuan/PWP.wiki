@@ -210,7 +210,14 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+The Event Location Map service provides venue location visualization for events by integrating with OpenStreetMap's mapping services. It allows users to view event venue locations on an interactive map directly in their browser. The goal is to help users visualize event locations.
+
+This is a **client-side auxiliary service** that:
+- Runs in the user's browser (JavaScript)
+- Communicates directly with external services (OpenStreetMap)
+- Does not perform heavy processing on the API server
+- Provides enhanced UI functionality without overloading the backend
+
 
 ---
 
