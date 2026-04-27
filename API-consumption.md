@@ -239,7 +239,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+<img width="663" height="523" alt="image" src="https://github.com/user-attachments/assets/5284011c-4350-4214-babc-ea06f900ed32" />
 
 ---
 ## Auxiliary service implementation
