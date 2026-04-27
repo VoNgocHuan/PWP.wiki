@@ -59,7 +59,24 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+
+The Ticketing Client is a browser-based client that consumes the Ticketing REST API. It's a client that allows users to interact with the backend through a simple web interface.
+
+Goals of the Application:
+Browse events: View all available events with details (title, venue, city, date)
+Purchase tickets: Buy tickets for events directly from the web interface
+Manage personal order: View purchased tickets, cancel orders
+User authentication: Login/logout via email and password
+Search events: Filter events by title, venue, or city
+
+it is a simple, user-friendly web interface to discover and buy tickets without dealing with API calls directly. 
+
+RESTful API Functionality Consumed:
+API Endpoint | Method | Function in Client
+/api/auth/login/ | POST | User login with email/password
+/api/auth/logout/ | POST | User logout (revoke token)
+/api/events/ | GET | Load and display all events with tickets
+/api/orders/ | POST | Purchase a ticket
 
 ---
 
