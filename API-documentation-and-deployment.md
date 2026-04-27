@@ -95,7 +95,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+<img width="601" height="501" alt="deployment" src="https://github.com/user-attachments/assets/3c0572c8-58ae-4c7f-8160-95b974dbd451" />
 
 ---
 
@@ -115,7 +115,14 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+| Tool | Purpose | Alternative Tools |
+|------|---------|-------------------|
+| **Docker and Docker Compose** | Starts stops and manages all components as containers, allows deployment with single command | Kubernetes, Podman |
+| **Python + Flask + Gunicorn** | Handles REST API logic, authentication, ticket purchase, and database calls | Django, FastAPI, Node.js |
+| **Nginx** | Serves frontend and proxies API requests to backend, handles HTTP, serves `index.html` | Apache HTTP Server, Caddy |
+| **PostgreSQL 16** | Persistent data storage for users, events, tickets, and orders | MySQL, MariaDB, SQLite, MongoDB |
+| **Redis 7** | In‑memory cache for API responses, caches event listings to reduce load on db | Memcached, built‑in Flask caching |
+| **CSC Cloud cPouta** | Provides compute, networking and storage for running service  | AWS, GCP, Azure |
 
 ---
 
