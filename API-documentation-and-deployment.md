@@ -166,13 +166,15 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+### VSCode Github Copilot
+- Used for generating docstrings and help with testing. Was also used in repetitive responses option in API documentation.
 ---
 
-# Resources allocation
+## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|deployment|Niklas|16 hours| 
+|API documentation|Huan|15 hours| 
+|hypermedia|Niranjan|15 hours| 
+|tests|Ferdaus|15 hours|
+
