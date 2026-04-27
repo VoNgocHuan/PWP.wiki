@@ -72,11 +72,11 @@ Search events: Filter events by title, venue, or city
 it is a simple, user-friendly web interface to discover and buy tickets without dealing with API calls directly. 
 
 RESTful API Functionality Consumed:
-API Endpoint | Method | Function in Client
-/api/auth/login/ | POST | User login with email/password
-/api/auth/logout/ | POST | User logout (revoke token)
-/api/events/ | GET | Load and display all events with tickets
-/api/orders/ | POST | Purchase a ticket
+|API Endpoint | Method | Function in Client |
+|/api/auth/login/ | POST | User login with email/password |
+|/api/auth/logout/ | POST | User logout (revoke token) |
+|/api/events/ | GET | Load and display all events with tickets |
+|/api/orders/ | POST | Purchase a ticket |
 
 ---
 
