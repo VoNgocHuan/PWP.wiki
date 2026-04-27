@@ -131,7 +131,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-<img width="1885" height="757" alt="image" src="https://github.com/user-attachments/assets/4aca4a83-a15e-43fb-87b3-2bf20fc28072" />
+
+<img width="600" height="400" alt="Rough_sketch" src="https://github.com/user-attachments/assets/dfa374db-c0cd-4469-9784-0ac5a0f66c9a" />
 
 
 
@@ -189,6 +190,12 @@ Draw the screen workflow of your client (show the possible screens that you can 
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+
+<img width="1237" height="644" alt="image" src="https://github.com/user-attachments/assets/0959bccb-ead9-46eb-91a4-c5aaae0684ea" />
+
+<img width="1234" height="644" alt="image (1)" src="https://github.com/user-attachments/assets/f18910c4-eeba-4c9d-a588-e65b674e4ae5" />
+
+<img width="1237" height="644" alt="image (2)" src="https://github.com/user-attachments/assets/0749bd51-4a22-40fb-99d4-35521254e00e" />
 
 ---
 
