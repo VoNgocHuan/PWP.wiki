@@ -60,7 +60,16 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+The “Platform for real-time ticket sales” is an events management interface which allows the management of events and their details, ticket type availability, purchasing of tickets and management of users. The API will be configured to accommodate the real time transaction of event ticket sales and still exhibit consistency and reliability of the same during concurrent access.
+
+This API would be a single element of a larger distributed event management ecosystem. User-facing web or mobile applications, payment processing services, and notification service may be included in other elements of this ecosystem. However, this API is only dedicated to storage and exposing of core event and ticketing information via a RESTful interface.
+
+The primary functionality exemplified by the API is:
+* Browsing available events.
+* Verifying availability of ticket.
+* Reservation and purchase of different ticket types.
+The API contains the ticketing logic and data access in a simple HTTP-based interface. It does not contain detailed user interfaces, or execution of the payment process, which are the functions of other components in the bigger system. This division enables the API to be focused and reusable as well as scalable.
+
 
 ---
 
@@ -89,7 +98,38 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API is constructed upon a few practical ideas which are key to the event ticketing systems. The concepts are what determine the data model and inform how the API resources will be designed in subsequent stages of the project.
+
+**User:**
+
+Refers to an individual customer of the event ticketing platform. The user can search events, buy tickets and view their reservations. The system records basic user data and history regarding activities as far as ticket purchases are concerned.
+  
+**Event:**
+
+It is a phenomena like a concert, conference, or sport match. Descriptive information in an event includes name, location, date and desctiption. 
+
+**Ticket:**
+
+It represents a single ticket that is related to a certain event. Reservable tickets in an event contain details such as id, event, name, price, capacity and remaining tickets. Tickets are utilized in making sure that there is no overcapacity of the events. A reserved ticket contains information such as user id, ticket id, reservation date and status for showing whether the ticket has been used yet or not.
+
+**Relations among concepts:**
+* A user can create zero, one or more orders.
+* An order can contains one or more tickets of different types.
+* Each ticket only belongs to exactly one event.
+* An Event can have one, many or none tickets.
+* A ticket order will reduce the amount of available tickets by the amount purchased.
+
+**Example API resources:**
+* /users
+* /events
+* /ticket
+* /orders
+
+**Concept diagram:**
+
+![Ticket](https://github.com/user-attachments/assets/39484585-ed0c-488a-981e-f031b674f5a1)
+
+<sub>This figure shows the interaction between the users and the events in terms of purchasing tickets.</sub>
 
 ---
 
@@ -107,7 +147,16 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+The system has various clients and services that can use the Event Ticketing and Recommendation API.
+
+**1. Human-usable client (Web or Mobile Application)**
+
+ The API can be used in a web, mobile event ticketing application to:
+* Show a list of events that are available.
+* Display availability of show tickets to events of choice.
+* Enable the users to book and buy tickets as well as view them.
+
+The client communicates with the API based on the HTTP requests and processes the responses in the form of JSON to display the information to the final users.
 
 
 
@@ -131,7 +180,12 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+There are a few current platforms that offer APIs to events management and ticketing. The **Eventbrite API** is one such example that enables developers to manage events, sell and access event and attendee data.
+
+The Eventbrite API can be defined as a **CRUD-based RESTful API**, which means that it provides resources including events, tickets and orders, which are considered to be created, read, updated and deleted with the mainstream use of the standard HTTP methods. It has representations in JSON format and resource-based URLs, according to REST principles.
+
+One of the clients who use the Eventbrite API is an **event discovery web application** that pulls events based on location and category and allows the user to register or purchase tickets. This client communicates with the API to retrieve event listings, make orders and show the event information to the users.
+
 
 ---
 
@@ -147,8 +201,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Overview|MD. Nur-E Ferdaus|3 hours| 
+|Main Concept|Niklas Raesalmi|2-3 hours| 
+|API|Huan Vo|2 hours| 
+|Related|Niranjan Sreegith|2 hours| 
 |||| 
