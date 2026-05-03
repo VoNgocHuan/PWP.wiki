@@ -86,7 +86,83 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ||||||| 
 ||||||| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+This database supports an event ticketing platform. It stores information about users, events, tickets, and orders. The database is designed to ensure data consistency, support concurrent transactions, and maintain relationships between key entities such as user, event, ticket, order. Each table represents a core concept in the ticketing system and relationships are enforced using foreign keys.
+
+<li> <strong>USER</strong> </li>
+
+<bloquote>
+
+This database table contains information about the individual users on the platform. A user can view and purchase tickets and modify their user details such as name and email or disable their account
+
+</bloquote>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Not null|-|Must be unique|Primary key| 
+|name|String, max length 120 char|Not null|Must be full name|First name Last name|-| 
+|email|String, max length 250 char|Not null|Email format required|Must be unique|-| 
+|status|String|Not null, active or disabled|Shows if the user has deleted their account|active by default|If disabled, account usage not possible| 
+|created_at|DateTime|Not null|Shows when user was created|Takes current time when created|-| 
+
+
+<li> <strong>EVENT</strong> </li>
+
+<bloquote>
+
+This table consists of information about events posted on the platform. An event contains multiple ticket types and availability information.
+
+</bloquote>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Not null|-|Must be unique|Primary key| 
+|title|String, max length 250 char|Not null|Event name|-|-| 
+|venue|String, max length 200 char|Not null|Event place|-|-| 
+|city|String, max length 200 char|Not null|City of the event|-|-|
+|description|Text| Can be null|Can give details such as agenda, what to wear, etc.|-|-|
+|starts_at|DateTime|Not null|Shows when event starts|-|-| 
+|ends_at|DateTime|Can be null|Shows when event ends|-|-| 
+|status|String, max length 20 char|Not null, must be either active or cancelled|Shows if event has been cancelled|Default is active|-|
+|created_at|DateTime|Not null|Shows when event was created|Takes current time when created|-| 
+
+<li> <strong>TICKET</strong> </li>
+
+<bloquote>
+
+Presents different kinds of tickets available for an event. Stores information about remaining tickets.
+
+</bloquote>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Not null|-|Must be unique|Primary key| 
+|event_id|Integer|Not null|Links ticket with event||Foreign key for Event.id| 
+|name|String, max len 100 char|Not null|Ticket type name like Standard, VIP, etc.|Must be unique per event|| 
+|price|Numeric|>= 0|Not null|-|-| 
+|capacity|>= 0|Not null|Number of tickets for this ticket type|-|-|
+|remaining|>= 0|Not null|Number of tickets left for this ticket type|Can not be more than capacity|-|
+
+<li> <strong>ORDER</strong> </li>
+
+<bloquote>
+
+Contains information about a single ticket purchase. One row in orders equals one ticket, so buying 3 tickets results in 3 rows for simplified design.
+
+</bloquote>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Not null|-|Must be unique|Primary key| 
+|user_id|Integer|Not null|Links user with purchased ticket|-|Foreign key for User.id| 
+|ticket_id|Integer|Not null|Links purchase with ticket type|-|Foreign key for Ticket.id| 
+|status|String, max len 20 char|either used or not_used|Shows whether the ticket has been used yet to access the event|default is not_used|-| 
+|created_at|DateTime|Not null|Shows when event was created|Takes current time when created|-| 
+
+![Ticket_DB-Relations](https://github.com/user-attachments/assets/8a06d544-a8e6-4edb-a976-eb5f2c49b9eb)
 
 ---
 
@@ -128,15 +204,14 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+GitHub Copilot (VS Code extension) was used as an AI-assisted programming tool for code suggestions, autocompletion, and debugging assistance.
 
 ---
 
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design|Niklas Raesalmi, MD. Nur-E Ferdaus, Huan Vo|6-8 hours| 
+|ORM models|Niranjan Sreegith, MD. Nur-E Ferdaus|1-2 hours| 
+|Database setup & population scripts|Niranjan Sreegith, Niklas Raesalmi|5-7 hours| 
+|README & Documentation|Niranjan Sreegith, Niklas Raesalmi, MD. Nur-E Ferdaus, Huan Vo|3-4 hours| 
