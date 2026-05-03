@@ -219,34 +219,6 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-The Event Location Map service provides venue location visualization for events by integrating with OpenStreetMap's mapping services. It allows users to view event venue locations on an interactive map directly in their browser. The goal is to help users visualize event locations.
-
-This is a **client-side auxiliary service** that:
-- Runs in the user's browser (JavaScript)
-- Communicates directly with external services (OpenStreetMap)
-- Does not perform heavy processing on the API server
-- Provides enhanced UI functionality without overloading the backend
-
-
----
-
-### Functional requirements
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Provide a diagram that shows how the service communicates with other parts in the ecosystem.
-
-</bloquote>
-
-</details>
-
----
-
-<img width="663" height="523" alt="image" src="https://github.com/user-attachments/assets/5284011c-4350-4214-babc-ea06f900ed32" />
 
 ---
 ## Auxiliary service implementation
