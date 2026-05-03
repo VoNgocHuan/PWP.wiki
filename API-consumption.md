@@ -227,7 +227,7 @@ Sending emails directly inside the main API would be problematic because SMTP co
 
 <img width="720" height="156" alt="image" src="https://github.com/user-attachments/assets/a9497020-ae3a-4950-9534-690b5d0bcf70" />
 
-
+the auxiliary service uses MailHog as a fake SMTP server for testing and demonstration. 
 
 ---
 ## Auxiliary service implementation
