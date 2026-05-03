@@ -219,6 +219,15 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
+The auxiliary service is a Ticket Confirmation Email Service. It is an independent Flask microservice that sends confirmation emails when users purchase tickets through the Ticketing API.
+
+When a user buys a ticket, the main Ticketing API first creates the order and stores it in the database. After the order has been successfully created, the API sends an HTTP request to the Email Service. The Email Service then formats a confirmation email and sends it through SMTP. For development and demonstration, the SMTP server is MailHog, which is a fake local email inbox. 
+
+Sending emails directly inside the main API would be problematic because SMTP communication can be slow, unreliable, and dependent on external mail provider configuration, so we made a separate service to accomplish this. 
+
+<img width="720" height="156" alt="image" src="https://github.com/user-attachments/assets/a9497020-ae3a-4950-9534-690b5d0bcf70" />
+
+
 
 ---
 ## Auxiliary service implementation
