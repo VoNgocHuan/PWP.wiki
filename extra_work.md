@@ -45,13 +45,16 @@ This is a **client-side auxiliary service** that:
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+We utilized the tool OpenCode with the model MiniMax M2.5 Free to format the embedding of the map into the frontend layout with the following prompt:
+
+Add an embedded map display to each of the events in the frontend using OpenStreetMap. The map should show the venue location for each event using the venue name and city from the event data. There should be a button that opens and closes the map. The first time that the map is opened, the Nominatim API should be used to find the coordinates and they should be cached for later use.
+
 ---
 
-# Resources allocation 
+# Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Technology research, initial implementation|Niranjan|2 hours| 
+|Technology research, code review, debugging|Niklas|3 hours| 
+|Code review|Huan|1 hours| 
+|Code review|Ferdaus|1 hours| 
