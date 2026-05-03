@@ -191,7 +191,6 @@ The API follows the core REST architectural principles: Addressability, Uniform 
 ### Addressability
 The API follows the core REST architectural principles: Addressability, Uniform Interface, and Statelessness.
 
-### Addressability
 Each resource has a unique URI:
 
 - `/api/users/`
