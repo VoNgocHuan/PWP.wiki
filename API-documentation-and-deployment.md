@@ -173,7 +173,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|deployment|Niklas|16 hours| 
+|containerization, deployment|Niklas|16 hours| 
 |API documentation|Huan|15 hours| 
 |hypermedia|Niranjan|15 hours| 
 |tests|Ferdaus|15 hours|
