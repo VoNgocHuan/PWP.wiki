@@ -31,7 +31,7 @@ The Event Location Map service provides venue location visualization for events 
 
 This is a **client-side auxiliary service** that:
 - Runs in the user's browser (JavaScript)
-- Communicates directly with external services (OpenStreetMap)
+- Communicates directly with external services (OpenStreetMap, Nominatim API)
 - Does not perform heavy processing on the API server
 - Provides enhanced UI functionality without overloading the backend
 
