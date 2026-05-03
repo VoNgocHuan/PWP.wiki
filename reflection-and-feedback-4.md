@@ -70,7 +70,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
----
+<bloquote>
+One of the most important improvements which I would like to implement in the API is to add proper role-based access control, since right now there is no distinction between an administrator who can create events and a normal user who can only purchase tickets, anyone with a valid token can technically hit any endpoint, which is not realistic in a real ticketing system. The token uniqueness bug I fixed during deadline 4 testing also indicated that there was a deeper issue, and keeping that in mind I would like to redesign the authentication to use refresh tokens in addition to access tokens so that the sessions are managed in a safer and more secure manner and the user does not get locked out unexpectedly after logout. In the case of the orders resource in particular, I would like to add the possibility to buy several tickets at once instead of one order row per ticket since the current design is working but creates unnecessary rows in the database and makes it more difficult for the client to display an order summary in a clean way. On the client side, the frontend at the moment only consumes four API endpoints, so a significant improvement would be to make it fully hypermedia driven so it reads Mason controls in each response and dynamically builds the UI instead of hardcoded URLs in the JavaScript.
+</bloquote>
+
 
 ## Lessons learnt
 <details>
@@ -90,7 +93,10 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
----
+<bloquote>
+The first thing that I would do differently, in case I started this project again, is that I would plan the authentication layer earlier in the project instead of adding it later since we ran into the token revocation bug precisely because auth was bolted on afterwards at an already built core API. I would also write functional tests much earlier in the process because during the deadline 3 work, the test suite were able to identify real bugs that were missed during the manual testing, such as the ticket inventory were not decrementing correctly and the event time constraint showing up as an unexpected 409 at the API layer, which taught me that tests are most useful during the development process, not the end of the process.  I would also reconsider the order resource design because a single row per ticket sounded simple at that time but created complexities in the client and made partial cancellations of multiple-ticket purchases a bit tricky to handle appropriately.
+</bloquote>
+
 
 
 
@@ -111,7 +117,10 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
----
+<bloquote>
+I think the hardest part of the project to me was maintaining the implementation in sync with the documentation and database logic at the same time, in particular with ticket inventory updates, nested resources, and validation rules. The testing stage was quite helpful to me since it revealed problems such as the wrong status codes, invalid request processing and endpoint problems that were difficult to identify during manual testing. The documentation was the simplest thing to do after the API structure and the database relationship were clearly finalized.
+</bloquote>
+
 
 ## Comments about the course
 <details>
@@ -130,6 +139,10 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+<bloquote>
+I believe that the course was very practical as it followed the entire workflow of a real project of REST API, starting with planning and database design and moving to implementation, deployment, testing and client integration. The deadline-based structure was really helpful as it helped us to keep the project organized and easier to handle step by step. The one thing that might be improved is to provide a bit more examples or direction about the depth of technical documentation that should be required in the wiki reports, particularly in the later deadlines. Overall the course was a valuable hands-on experience.
+</bloquote>
 
 ---
 
