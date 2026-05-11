@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+Vo Ngoc Huan
 
 ---
 ## Future Work
@@ -65,9 +63,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+i wanted to implement a recommendation tab. currently we lack this function entirely so adding it would be a good way to improve our application and give the users a more accurate way of finding their preferred events.
 
 ---
 
@@ -86,8 +82,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+i think if I got a second chance, i think a more concrete development plan is great. Back then we only have a vague idea of how to implement our application. 
 
 ---
 
@@ -108,7 +103,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+i think the most difficult part of this project was trying to find a good but feasible idea to add to our project. Some idea we had were Machine learning recommendation, 
 
 ---
 
@@ -128,7 +123,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+it was a fun course, some part were done much better than other. i do wish there was another meeting for dl 5. currently the final and 5th deadline are the same so we can't get feedback for our API client and Auxiliary function.
 
 ---
 
