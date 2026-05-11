@@ -96,7 +96,7 @@ Discuss in this section the things that you would have done differently if you s
 :pencil2: *Write here your text*
 
 I would think about authentication and authorization earlier because in this project the basic API was implemented first and authentication was added later and that made some parts more difficult, because after adding login and tokens, many endpoints also needed permission checks and frontend changes. Another thing I learned is that tests are most useful when they are written during development, not only at the end. Especially the automated tests found problems that were easy to miss. I would also test the full Docker environment earlier, because the system errors encountered after that implementation or during it were different and it would have been nice to begin with it, now that i know how everything else is built. On a lesser note i would have liked to review the database schema, but that is less clear, as I am not too sure how to define it very well in advance when still designing the system.
-I would also definitely keep the documentation updated at the same time as the code. Naturally, parts of the project changed during development, especially and if I had updated the documentation immediately after each change, the final reporting would have been easier and more accurate.
+I would also definitely keep the documentation updated at the same time as the code. Naturally, parts of the project changed during development, and if I had updated the documentation immediately after each change, the final reporting would have been easier and more accurate.
 
 ---
 
