@@ -70,7 +70,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
-
+In the future, I would improve the API by making it more complete for real ticket sales, because what we have currently is very rudimentary, restricted by the scope of this course of course. One important improvement would be adding "pagination" and filtering for the events because, at the moment, the client mainly loads the event list directly, which works for a small demo database, but it would not scale well if the system had hundreds of events or ticket types. I would not use this system if those features were not there.
+Another improvement I would make to the API is to add clearer permission levels, as right now, authentication only checks for users logging in. In a real ticketing system, normal users should only really be able to browse events and buy tickets, while event creation, ticket creation, event editing, and deletion should belong to organizers or administrators. I would add roles to the user model and check those roles and in that way protecting protected actions. For the application, I would split the frontend JavaScript into smaller parts. Right now, authentication, event list, ticket purchasing, order list, map, and error handling are all in one file. That is way too much. I mean it works, but it becomes harder to maintain as the project grows.
+And i think finally for the deployment I would add a CI/CD pipeline, for example with GitHub Actions, so tests could run automatically before deployment. This would reduce mistakes and also make updating the application so much more seamless.
 ---
 
 ## Lessons learnt
