@@ -71,7 +71,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
-In its current state, the API treats all users as equals while it should be differentiating regular users from event organizers. Endpoints like POST /api/events/ should be restricted to organizers only, and individual event edits and delete should be restricted to only the organizers of that specific event.
+In its current state, the API treats all users as equals while it should be differentiating regular users from event organizers. Endpoints like POST /api/events/ should be restricted to organizers only, and individual event edits and delete should be restricted to only the organizers of that specific event. Also the delete ticket function should return the deleted ticket back to the available tickets as right now it vanishes from both.
 
 The client application could be improved by automating the CI/CD pipeline using e.g. Github Actions. Currently the deployment process in done manually from start to finish. This would speed up the maintenance and updating of the service by minimizing the human error during the process, adding automatic tests to check for issues before making the change, and making it easier to reverse changes if there are issues that arise. Also using Docker compose for running the application limits its scalability and robustness. Switching from using Regular VMs with CSC Cloud cPouta to Rahti that uses OpenStack with Kubernetes would allow for auto-scaling with nodes, automatic replacement of failing pods for resilience, automated deployments and health checks, among other improvements. This would allow high availability and service robustness even under heavy loads.
 
