@@ -103,7 +103,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-i think the most difficult part of this project was trying to find a good but feasible idea to add to our project. Some idea we had were Machine learning recommendation, 
+i think the most difficult part of this project was trying to find a good but feasible idea to add to our project. AN idea we had were Machine learning recommendation. We didn't have the knowledge to implement the recommendation and machine learning yet so we have to leave that out.
 
 ---
 
