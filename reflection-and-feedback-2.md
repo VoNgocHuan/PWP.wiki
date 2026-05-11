@@ -49,6 +49,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 :pencil2: *Write the name of the student that wrote this section*
 
+Niranjan Sreegith
 ---
 ## Future Work
 <details>
@@ -68,6 +69,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
+
 
 ---
 
